@@ -1,0 +1,8 @@
+package com.anukriti.parking_lot_lld.strategy.payment_strategy;
+
+public class CreditCardPayment implements PaymentStrategy{
+    @Override
+    public void processPayment(double amount) {
+        System.out.println("Processing credit card payment of $" + amount);
+    }
+}
