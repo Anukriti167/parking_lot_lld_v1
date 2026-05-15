@@ -14,16 +14,7 @@ public abstract class Vehicle {
     private VehicleType vehicleType;
     private ParkingFeeStrategy feeStrategy;
 
-    public double calculateFees(int duration, DurationType type){
+    public double calculateFee(int duration, DurationType type){
         return feeStrategy.calculateFee(vehicleType, duration, type);
     }
-
-//    public String getVehicleType(){
-//        switch (vehicleType){
-//            case CAR: return "car";
-//            case BIKE: return "bike";
-//            case OTHER: return "other";
-//            default: throw new IllegalArgumentException("Not a listed vehicle");
-//        }
-//    }
 }
