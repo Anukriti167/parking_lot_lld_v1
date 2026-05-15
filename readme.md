@@ -21,7 +21,6 @@ A simple Low Level Design (LLD) implementation of a Parking Lot System using Jav
 - Polymorphism
 - Enums
 - Service Layer Design
-- 
 
 ## APIs
 - `POST /parking/park`
